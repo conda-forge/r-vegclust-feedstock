@@ -3,7 +3,7 @@
 
 package:
   name: r-vegclust
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5b3cc4da0eb41de2b636cd09274e5e1e0305b16997221faebcd36025bd552991
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
